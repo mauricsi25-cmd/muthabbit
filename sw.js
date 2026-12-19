@@ -1,5 +1,5 @@
 // مُثبِّت — تثبيت نسخة واحدة متكاملة للعمل دون اتصال
-const CACHE = 'muthabbit-v2-signals';
+const CACHE = 'muthabbit-v3-ar-reveal';
 const FILES = ['./', './index.html', './warsh.json', './suras.json', './warsh.woff2',
   './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 const paths = new Set(FILES.map(f => new URL(f, self.registration.scope).pathname));
